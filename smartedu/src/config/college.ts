@@ -1,0 +1,15 @@
+export const COLLEGE_CONFIG = {
+  appName: 'SmartEdu',
+  tagline: 'VTU Student Academic Performance Analytics & Risk Prediction System',
+  collegeName: 'Rao Bahadur Y Mahabaleshwarappa Engineering College (RYMEC)',
+  collegeShortName: 'RYMEC',
+  department: 'Computer Science and Engineering',
+  departmentCode: 'CSE',
+  university: 'VTU',
+  scheme: '2022 Scheme',
+  admissionBatch: '2023–24',
+  academicYear: '2025–26',
+  sections: ['A', 'B', 'C'] as const,
+  semesters: [1, 2, 3, 4, 5, 6, 7, 8] as const,
+  exampleUsn: '3VC24CS001',
+} as const
